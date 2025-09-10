@@ -1,0 +1,30 @@
+.btn{
+  background-color: salmon;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.imagen{
+  width: 200px;
+  border-radius: 20px;
+  border: 2px solid salmon;
+  display: block;
+  transition: transform 1s;
+  animation: movimiento 2s;
+}
+
+@keyframes movimiento{
+  from{
+    transform: rotate(90deg);
+  }
+  to{
+    transform: rotate(0deg);
+  }
+}
+
+
+
